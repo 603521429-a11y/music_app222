@@ -1,0 +1,54 @@
+name: music_app
+description: A music player app with WebDAV support
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # WebDAV 客户端
+  webdav_client: ^1.2.0
+
+  # 音频播放
+  just_audio: ^0.9.36
+
+  # 后台播放和通知栏控制
+  audio_service: ^0.18.11
+
+  # 权限处理
+  permission_handler: ^11.0.1
+
+  # 路径提供
+  path_provider: ^2.1.1
+
+  # 本地数据库
+  sqflite: ^2.3.0
+  sqflite_common_ffi: ^2.3.0
+
+  # 状态管理
+  provider: ^6.1.1
+
+  # 安全存储
+  flutter_secure_storage: ^9.0.0
+
+  # 元数据解析
+  metadata_god: ^4.2.0
+
+  # HTTP 客户端
+  http: ^1.1.0
+
+  # 图片缓存
+  cached_network_image: ^3.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
